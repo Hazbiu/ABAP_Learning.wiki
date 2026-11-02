@@ -7,7 +7,7 @@
   - **SQL:** Reads and modifies database data.
   - **EML:** Reads and modifies RAP business objects.
 
-## Statements and Expressions
+# Statements and Expressions
 
 - **Two types of statements shown:**
   - **Declarative:** Define variables and their types. Example: `DATA age TYPE i.` creates an integer variable.
@@ -22,7 +22,7 @@
 - **`.`:** Ends a statement. One statement can span several lines, a line break alone does not end it.
 - **Literals and variables:** `'Hello'` is literal text, `name` refers to the value stored in a variable.
 
-### Short Example
+## Short Example
 
 ```abap
 DATA name TYPE string.
