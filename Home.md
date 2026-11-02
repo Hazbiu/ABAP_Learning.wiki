@@ -19,8 +19,8 @@
   - **Conditional:** `COND` chooses a value using `WHEN`, `THEN`, and `ELSE`.
 - **`&&`:** Joins text without automatically adding spaces. Example: `'Hello' && ' ' && 'Keti'` produces `Hello Keti`.
 - **`#`:** Lets ABAP infer a type from the surrounding context where the syntax supports it, for example in `COND #( ... )`.
-- **`.`:** Ends a statement. One statement can span several lines; a line break alone does not end it.
-- **Literals and variables:** `'Hello'` is literal text; `name` refers to the value stored in a variable.
+- **`.`:** Ends a statement. One statement can span several lines, a line break alone does not end it.
+- **Literals and variables:** `'Hello'` is literal text, `name` refers to the value stored in a variable.
 
 ### Short Example
 
@@ -34,4 +34,4 @@ text = 'Hello' && ' ' && name.
 
 The declarations create two text variables. The assignments set `name` to `Keti` and `text` to `Hello Keti`.
 
-An assignment is itself an executable statement; its right-hand side can contain an expression.
+An assignment is itself an executable statement, its right-hand side can contain an expression.
