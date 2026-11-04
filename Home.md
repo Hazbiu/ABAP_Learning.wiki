@@ -34,4 +34,24 @@ text = 'Hello' && ' ' && name.
 
 The declarations create two text variables. The assignments set `name` to `Keti` and `text` to `Hello Keti`.
 
+# Data Objects in ABAP
+
+A data object in an ABAP program represents a reserved section of the program memory.
+
+ABAP knows three types of data objects: Variables, Constants, and Literals.
+
+| Type | Meaning | Example |
+|---|---|---|
+| **Variable** | A named value that can change while the program runs. | `booked_seats` |
+| **Constant** | A named value that stays fixed while the program runs. | `max_seats` |
+| **Literal** | A value written directly in the code. | `180`, `1`, `'LH'` |
+
+```abap
+DATA booked_seats TYPE i.              " Starts at 0
+CONSTANTS max_seats TYPE i VALUE 180.  " Stays at 180
+
+booked_seats = booked_seats + 1.       " Changes from 0 to 1
+```
+
+`TYPE i` means **integer**. In the constant declaration, `max_seats` is the constant’s name and `180` is the literal that sets its value.
 An assignment is itself an executable statement, its right-hand side can contain an expression.
