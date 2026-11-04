@@ -54,4 +54,3 @@ booked_seats = booked_seats + 1.       " Changes from 0 to 1
 ```
 
 `TYPE i` means **integer**. In the constant declaration, `max_seats` is the constant’s name and `180` is the literal that sets its value.
-An assignment is itself an executable statement, its right-hand side can contain an expression.
