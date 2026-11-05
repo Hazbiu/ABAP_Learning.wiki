@@ -90,19 +90,3 @@ DATA quantity   TYPE i VALUE 42.
 DATA price      TYPE p LENGTH 8 DECIMALS 2 VALUE '49.95'.
 DATA today      TYPE d VALUE '20261105'.
 ```
-
-
-## Other Types
-
-| Type | Purpose |
-|---|---|
-| Structure | Groups related fields |
-| Internal table | Stores multiple rows; standard, sorted, or hashed |
-| Reference | Refers to data or objects: `REF TO` |
-| Enumeration | Defines a set of named values |
-| Mesh | Connects internal tables through associations |
-| RAP derived type | Provides structures and tables for RAP operations |
-
-`abap_bool` is a predefined character-based type used with `abap_true` and `abap_false`.
-
-**Generic types**, such as `any`, `numeric`, and `ANY TABLE`, leave some properties unspecified and are used mainly for parameters and field symbols.
