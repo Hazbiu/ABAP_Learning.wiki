@@ -80,8 +80,6 @@ A **data type** determines what a variable can store and its technical propertie
 | `x` | Fixed-length binary data | Hexadecimal `'FF00'` |
 | `xstring` | Variable-length binary data | Image or PDF bytes |
 
-*`b` and `s` cannot be used directly after `TYPE`; access them through Dictionary types such as the data elements `int1` and `int2`.
-
 ## Declaration Examples
 
 ```abap
