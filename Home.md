@@ -93,11 +93,6 @@ DATA price      TYPE p LENGTH 8 DECIMALS 2 VALUE '49.95'.
 DATA today      TYPE d VALUE '20261105'.
 ```
 
-- `LENGTH`: characters for `c` and `n`; bytes for `p` and `x`.
-- `DECIMALS`: digits after the decimal point for `p`.
-- **The type determines the space:** `TYPE i` uses 4 bytes whether the value is `42` or `100`.
-- `n` stores digit text; use numeric types for calculations.
-- `f` can introduce decimal rounding differences.
 
 ## Other Types
 
